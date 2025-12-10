@@ -1,0 +1,17 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --font-family: "Open Sans", sans-serif;
+    --text-h1: 36px bold var(--font-family);
+    --text-h2: 32px bold var(--font-family);
+    --text-h3: 28px bold var(--font-family);
+    --subtitle: 16px italic var(--font-family);
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+}
